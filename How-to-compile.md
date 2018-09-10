@@ -8,4 +8,4 @@ and then move openhmd-chat file from `./target/release` to `./`
 
 Dependencies:
 
-`libopus-dev, libopenhmd, openal-dev`
+`libopenhmd, liblua5.2, libopus-dev, openal-dev`
