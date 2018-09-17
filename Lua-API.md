@@ -31,6 +31,17 @@ example:
 ent = World.get_game_object("player")
 ent:set_position(0, 1, 0)
 ```
+* **load_model(path, name)**
+
+Loads model from file
+
+example:
+```lua
+World.load_model("./assets/models/yourmodel/model.obj", "my_model")
+ent = World.create_game_object()
+ent:with_model("my_model")
+ent = ent:build()
+```
 
 # GameObject
 ## Functions
