@@ -40,6 +40,7 @@ AddEvent("Update", "move_object", function()
 end)
 
 AddEvent("OnClientConnected", "preload_models", function(id)
-  World.load_model("./assets/models/cube/cube.obj", "cube")
+  script = "World.load_model('./assets/models/cube/cube.obj', 'cube')"
+  send_lua(script, id)
 end)
 ```
