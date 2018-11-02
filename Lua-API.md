@@ -1,44 +1,44 @@
 # World
 ## Functions
-* **create_game_object()**
+* **CreateGameObject()**
 
 Creates a GameObjectBuilder.
 
 example:
 ```lua
-ent = World.create_game_object()
+ent = World.CreateGameObject()
 ent = ent:build()
 ```
 
-* **get_all_objects()**
+* **GetAllObjects()**
 
 Returns a list of game objects.
 
 example:
 ```lua
-objects = World.get_all_objects()
+objects = World.GetAllObjects()
 for k, v in ipairs(objects) do
 	print(v:name())
 end
 ```
 
-* **get_game_object(name)**
+* **GetGameObject(name)**
 
 Gets game object with specific name.
 
 example:
 ```lua
-ent = World.get_game_object("player")
+ent = World.GetGameObject("player")
 ent:set_position(0, 1, 0)
 ```
-* **load_model(path, name)**
+* **LoadModel(path, name)**
 
 Loads model from file
 
 example:
 ```lua
-World.load_model("./assets/models/yourmodel/model.obj", "my_model")
-ent = World.create_game_object()
+World.LoadModel("./assets/models/yourmodel/model.obj", "my_model")
+ent = World.CreateGameObject()
 ent:with_model("my_model")
 ent = ent:build()
 ```
@@ -51,7 +51,7 @@ Set position of the game object.
 
 example:
 ```lua
-ent = World.get_game_object("player")
+ent = World.GetGameObject("player")
 ent:set_position(0, 1, 0)
 ```
 * **name()**
@@ -60,7 +60,7 @@ Returns name of game object.
 
 example:
 ```lua
-ent = World.get_game_object("player")
+ent = World.GetGameObject("player")
 print(ent:name()) -- Will print "player"
 ```
 
@@ -70,7 +70,7 @@ Returns position of the game object
 
 example:
 ```lua
-ent = World.get_game_object("player")
+ent = World.GetGameObject("player")
 print(ent:get_position())
 ```
 
@@ -78,7 +78,7 @@ print(ent:get_position())
 
 ## Example
 ```lua
-ent = World.create_game_object()
+ent = World.CreateGameObject()
 ent:with_position(0, 1, 0)
 ent:with_name("player")
 ent:with_model("cube")
