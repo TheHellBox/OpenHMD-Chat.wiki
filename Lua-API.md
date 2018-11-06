@@ -45,33 +45,73 @@ ent = ent:build()
 
 # GameObject
 ## Functions
-* **set_position(x, y, z)**
+* **SetPosition(x, y, z)**
 
 Set position of the game object.
 
 example:
 ```lua
 ent = World.GetGameObject("player")
-ent:set_position(0, 1, 0)
+ent:SetPosition(0, 1, 0)
 ```
-* **name()**
+
+* **SetRotation(x, y, z)**
+
+Set rotation of the game object.(euler, radians)
+
+example:
+```lua
+ent = World.GetGameObject("player")
+ent:SetPosition(0, 3.14 / 2, 0)
+```
+
+* **Name()**
 
 Returns name of game object.
 
 example:
 ```lua
 ent = World.GetGameObject("player")
-print(ent:name()) -- Will print "player"
+print(ent:Name()) -- Will print "player"
 ```
 
-* **get_position()**
+* **GetPosition()**
 
 Returns position of the game object
 
 example:
 ```lua
 ent = World.GetGameObject("player")
-print(ent:get_position())
+print(ent:GetPosition())
+```
+
+* **GetRotation()**
+
+Returns rotation of the game object(euler)
+
+example:
+```lua
+ent = World.GetGameObject("player")
+print(ent:GetRotation())
+```
+
+* **Direction(x, y, z)**
+Returns direction of game object(forward, right, left, back, e.t.c)
+
+example:
+```lua
+local dir = player_head:Direction(0, 0, 1) // gets forward direction
+player_body:LookAt(-dir[1], 0.0, dir[3])
+```
+
+
+* **LookAt(x, y, z)**
+Makes object to look at position
+
+example:
+```lua
+local dir = player_head:Direction(0, 0, 1) // gets forward direction
+player_body:LookAt(-dir[1], 0.0, dir[3])
 ```
 
 # GameObjectBuilder
